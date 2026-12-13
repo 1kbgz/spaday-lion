@@ -105,8 +105,20 @@ test("runs the component gallery in Pyodide", async ({ page }) => {
   await expect(page.locator(".hero h1")).toHaveText("Component gallery");
   expect(await page.locator(".gallery-card").count()).toBeGreaterThan(10);
   await expect(page.locator("lion-input-amount-dropdown")).toBeVisible();
-  const rendered = await renderedComponentTags(page, "lion-", ["lion-dialog"]);
-  expect(rendered.count).toBe(47);
+  await page.getByRole("button", { name: "Account actions" }).click();
+  await expect(page.locator("lion-item")).toBeVisible();
+  const rendered = await renderedComponentTags(page, "lion-", [
+    "lion-dialog",
+    "lion-menu",
+  ]);
+  expect(rendered.count).toBe(50);
+  const menu = page.locator("lion-menu");
+  await expect(menu.getByRole("menu")).toBeVisible();
+  await expect(menu.getByRole("menuitem")).toHaveCount(3);
+  await menu.getByText("Profile").focus();
+  await page.keyboard.press("ArrowDown");
+  await expect(menu.getByText("Preferences")).toBeFocused();
+  await page.keyboard.press("Escape");
   expect(rendered.unrendered).toEqual([]);
   await expect(
     page.locator("lion-selected-file-list", { hasText: "supplier-review.pdf" }),

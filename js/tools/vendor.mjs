@@ -67,6 +67,8 @@ function publicModules(name) {
   const modules = [];
   const prefixes = [];
   for (const [key, value] of Object.entries(map)) {
+    // Lion's demo modules import files from its source monorepo.
+    if (key === "./docs/*") continue;
     const target = exportTarget(value)?.replace(/^\.\//, "");
     if (!target) continue;
     const specifier = `${name}${key.slice(1)}`;

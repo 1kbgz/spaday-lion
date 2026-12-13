@@ -74,6 +74,8 @@ def test_tokens_cover_every_custom_property_consumed_by_registered_lion_componen
         if {"docs", "helpers", "test", "test-helpers"} & set(relative.parts):
             continue
         consumed.update(re.findall(r"var\((--[\w-]+)", path.read_text(encoding="utf-8")))
+    # OverlaysManager sets this on document.body to preserve scroll position.
+    consumed.discard("--scroll-y-compensation")
     assert {token.property for token in TOKENS.values()} == consumed
 
 

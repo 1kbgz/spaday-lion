@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@lion/ui':
-        specifier: 0.22.0
-        version: 0.22.0
+        specifier: 0.28.2
+        version: 0.28.2
     devDependencies:
       '@playwright/test':
         specifier: ^1.65.1
@@ -27,6 +27,9 @@ importers:
       lightningcss:
         specifier: ^1.33.0
         version: 1.33.0
+      lion-manifest:
+        specifier: npm:@lion/ui@0.21.1
+        version: '@lion/ui@0.21.1'
       nodemon:
         specifier: ^3.1.14
         version: 3.1.14
@@ -204,8 +207,11 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@lion/ui@0.22.0':
-    resolution: {integrity: sha512-n2tkygzFZlh2bx0ikYltQJqTej2aNMXgH5JiutYcnViVQErFzEsgqysUYoHUwSrw6s6ySIsFdoaP2gHLSUQlRQ==}
+  '@lion/ui@0.21.1':
+    resolution: {integrity: sha512-5koislLJBMWT1XiNIJM920UMZw3LpPMU3yyy1ps0SrHsAmkTAYa9NpPL7nwcgr+dPnDp7NwJoBvtX/bJuDnG/A==}
+
+  '@lion/ui@0.28.2':
+    resolution: {integrity: sha512-RKpd1YvIlHQOstxG3c1m36KmMwhvH5eX4avmtAWWeT1LEarF2CQ8ROBLIULkbx9J+zDPfGOraJERHiL7Lcq71A==}
 
   '@lit-labs/ssr-dom-shim@1.6.0':
     resolution: {integrity: sha512-VHb0ALPMTlgKjM6yIxxoQNnpKyUKLD04VzeQdsiXkMqkvYlAHxq9glGLmgbb889/1GsohSOAjvQYoiBppXFqrQ==}
@@ -1664,7 +1670,7 @@ snapshots:
   '@esbuild/win32-x64@0.28.2':
     optional: true
 
-  '@lion/ui@0.22.0':
+  '@lion/ui@0.21.1':
     dependencies:
       '@bundled-es-modules/message-format': 6.2.4
       '@open-wc/dedupe-mixin': 2.0.1
@@ -1672,6 +1678,17 @@ snapshots:
       '@popperjs/core': 2.11.8
       autosize: 6.0.1
       awesome-phonenumber: 7.8.0
+      ibantools: 4.5.4
+      lit: 3.3.3
+      singleton-manager: 1.8.0
+
+  '@lion/ui@0.28.2':
+    dependencies:
+      '@bundled-es-modules/message-format': 6.2.4
+      '@open-wc/dedupe-mixin': 2.0.1
+      '@open-wc/scoped-elements': 3.0.10
+      '@popperjs/core': 2.11.8
+      autosize: 6.0.1
       ibantools: 4.5.4
       lit: 3.3.3
       singleton-manager: 1.8.0
