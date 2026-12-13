@@ -1,0 +1,1 @@
+function t(e,u,{caretIndex:i}={}){e.value=u,i&&(e._inputNode.selectionStart=i,e._inputNode.selectionEnd=i),e._inputNode.focus(),e._inputNode.dispatchEvent(new Event("input",{bubbles:!0}))}export{t as a};

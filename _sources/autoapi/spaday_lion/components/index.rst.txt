@@ -42,6 +42,9 @@ Classes
    spaday_lion.components.LionListbox
    spaday_lion.components.LionOption
    spaday_lion.components.LionOptions
+   spaday_lion.components.LionMenu
+   spaday_lion.components.LionItem
+   spaday_lion.components.LionMenuitem
    spaday_lion.components.LionPagination
    spaday_lion.components.LionProgressIndicator
    spaday_lion.components.LionRadioGroup
@@ -100,7 +103,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionButtonReset(*children: spaday.component.Child, key: str | None = None, tabindex: float | None = None, disabled: bool | None = None, active: bool | None = None, type: str | None = None, **props: Any)
+.. py:class:: LionButtonReset(*children: spaday.component.Child, key: str | None = None, active: bool | None = None, type: str | None = None, tabindex: float | None = None, disabled: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -116,7 +119,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionButtonSubmit(*children: spaday.component.Child, key: str | None = None, tabindex: float | None = None, disabled: bool | None = None, active: bool | None = None, type: str | None = None, **props: Any)
+.. py:class:: LionButtonSubmit(*children: spaday.component.Child, key: str | None = None, active: bool | None = None, type: str | None = None, tabindex: float | None = None, disabled: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -171,7 +174,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionCheckboxIndeterminate(*children: spaday.component.Child, key: str | None = None, indeterminate: bool | None = None, mixed_state: bool | None = None, checked: bool | None = None, disabled: bool | None = None, modelValue: Any = None, choiceValue: Any = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, type: str | None = None, placeholder: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
+.. py:class:: LionCheckboxIndeterminate(*children: spaday.component.Child, key: str | None = None, indeterminate: bool | None = None, mixed_state: bool | None = None, readonly: bool | None = None, type: str | None = None, placeholder: str | None = None, checked: bool | None = None, disabled: bool | None = None, modelValue: Any = None, choiceValue: Any = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -194,7 +197,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionCheckbox(*children: spaday.component.Child, key: str | None = None, checked: bool | None = None, disabled: bool | None = None, modelValue: Any = None, choiceValue: Any = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, type: str | None = None, placeholder: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
+.. py:class:: LionCheckbox(*children: spaday.component.Child, key: str | None = None, readonly: bool | None = None, type: str | None = None, placeholder: str | None = None, checked: bool | None = None, disabled: bool | None = None, modelValue: Any = None, choiceValue: Any = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -233,7 +236,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionCombobox(*children: spaday.component.Child, key: str | None = None, autocomplete: Literal['none', 'list', 'inline', 'both'] | None = None, match_mode: Literal['begin', 'all'] | None = None, show_all_on_empty: bool | None = None, requireOptionMatch: bool | None = None, allow_custom_choice: bool | None = None, __shouldAutocompleteNextUpdate: Any = None, modelValue: Any = None, multiple_choice: bool | None = None, orientation: str | None = None, selection_follows_focus: bool | None = None, rotate_keyboard_navigation: bool | None = None, has_no_default_selected: bool | None = None, _noTypeAhead: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, _isFormOrFieldset: bool | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, disabled: bool | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, opened: bool | None = None, **props: Any)
+.. py:class:: LionCombobox(*children: spaday.component.Child, key: str | None = None, autocomplete: Literal['none', 'list', 'inline', 'both'] | None = None, match_mode: Literal['begin', 'all'] | None = None, show_all_on_empty: bool | None = None, requireOptionMatch: bool | None = None, allow_custom_choice: bool | None = None, __shouldAutocompleteNextUpdate: Any = None, opened: bool | None = None, modelValue: Any = None, multiple_choice: bool | None = None, orientation: str | None = None, selection_follows_focus: bool | None = None, rotate_keyboard_navigation: bool | None = None, has_no_default_selected: bool | None = None, _noTypeAhead: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, _isFormOrFieldset: bool | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, disabled: bool | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -375,7 +378,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionInputAmountDropdown(*children: spaday.component.Child, key: str | None = None, preferredCurrencies: Any = None, allowedCurrencies: Any = None, __dropdownSlot: str | None = None, currency: str | None = None, modelValue: Any = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, type: str | None = None, placeholder: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
+.. py:class:: LionInputAmountDropdown(*children: spaday.component.Child, key: str | None = None, preferredCurrencies: Any = None, allowedCurrencies: Any = None, __dropdownSlot: str | None = None, currency: str | None = None, currency_label: str | None = None, modelValue: Any = None, readonly: bool | None = None, type: str | None = None, placeholder: str | None = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -391,7 +394,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionInputAmount(*children: spaday.component.Child, key: str | None = None, currency: str | None = None, modelValue: Any = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, type: str | None = None, placeholder: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
+.. py:class:: LionInputAmount(*children: spaday.component.Child, key: str | None = None, currency: str | None = None, currency_label: str | None = None, modelValue: Any = None, readonly: bool | None = None, type: str | None = None, placeholder: str | None = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -407,7 +410,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionInputDate(*children: spaday.component.Child, key: str | None = None, modelValue: Any = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, type: str | None = None, placeholder: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
+.. py:class:: LionInputDate(*children: spaday.component.Child, key: str | None = None, modelValue: Any = None, readonly: bool | None = None, type: str | None = None, placeholder: str | None = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -423,7 +426,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionInputDatepicker(*children: spaday.component.Child, key: str | None = None, calendar_heading: str | None = None, has_arrow: bool | None = None, modelValue: Any = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, type: str | None = None, placeholder: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, opened: bool | None = None, **props: Any)
+.. py:class:: LionInputDatepicker(*children: spaday.component.Child, key: str | None = None, calendar_heading: str | None = None, opened: bool | None = None, modelValue: Any = None, readonly: bool | None = None, type: str | None = None, placeholder: str | None = None, has_arrow: bool | None = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -446,7 +449,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionInputEmail(*children: spaday.component.Child, key: str | None = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, type: str | None = None, placeholder: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
+.. py:class:: LionInputEmail(*children: spaday.component.Child, key: str | None = None, readonly: bool | None = None, type: str | None = None, placeholder: str | None = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -501,7 +504,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionInputIban(*children: spaday.component.Child, key: str | None = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, type: str | None = None, placeholder: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
+.. py:class:: LionInputIban(*children: spaday.component.Child, key: str | None = None, readonly: bool | None = None, type: str | None = None, placeholder: str | None = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -517,7 +520,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionInputRange(*children: spaday.component.Child, key: str | None = None, min: float | None = None, max: float | None = None, unit: str | None = None, step: float | None = None, no_min_max_labels: bool | None = None, min_label: str | None = None, max_label: str | None = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, type: str | None = None, placeholder: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
+.. py:class:: LionInputRange(*children: spaday.component.Child, key: str | None = None, min: float | None = None, max: float | None = None, unit: str | None = None, step: float | None = None, no_min_max_labels: bool | None = None, min_label: str | None = None, max_label: str | None = None, readonly: bool | None = None, type: str | None = None, placeholder: str | None = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -533,7 +536,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionInputStepper(*children: spaday.component.Child, key: str | None = None, min: float | None = None, max: float | None = None, valueTextMapping: Any = None, step: float | None = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, type: str | None = None, placeholder: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
+.. py:class:: LionInputStepper(*children: spaday.component.Child, key: str | None = None, min: float | None = None, max: float | None = None, valueTextMapping: Any = None, step: float | None = None, readonly: bool | None = None, type: str | None = None, placeholder: str | None = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -549,7 +552,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionInputTelDropdown(*children: spaday.component.Child, key: str | None = None, allowedRegions: Any = None, format_strategy: Any = None, format_country_code_style: str | None = None, activeRegion: str | None = None, preferredRegions: Any = None, _phoneUtil: Any = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, type: str | None = None, placeholder: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
+.. py:class:: LionInputTelDropdown(*children: spaday.component.Child, key: str | None = None, allowedRegions: Any = None, format_strategy: Any = None, format_country_code_style: str | None = None, activeRegion: str | None = None, preferredRegions: Any = None, _phoneUtil: Any = None, readonly: bool | None = None, type: str | None = None, placeholder: str | None = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -565,7 +568,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionInputTel(*children: spaday.component.Child, key: str | None = None, allowedRegions: Any = None, format_strategy: Any = None, format_country_code_style: str | None = None, activeRegion: str | None = None, preferredRegions: Any = None, _phoneUtil: Any = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, type: str | None = None, placeholder: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
+.. py:class:: LionInputTel(*children: spaday.component.Child, key: str | None = None, allowedRegions: Any = None, format_strategy: Any = None, format_country_code_style: str | None = None, activeRegion: str | None = None, preferredRegions: Any = None, _phoneUtil: Any = None, readonly: bool | None = None, type: str | None = None, placeholder: str | None = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, disabled: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -652,6 +655,61 @@ Module Contents
    .. py:attribute:: schema
 
 
+.. py:class:: LionMenu(*children: spaday.component.Child, key: str | None = None, openable_mode: Literal['disclosure', 'overlay'] | None = None, bar: bool | None = None, **props: Any)
+
+   Bases: :py:obj:`spaday.component.Component`
+
+
+   LionMenu is a list of choices. Whether it opens as an overlay or as a regular collapsible (disclosure) is configurable via `openable-mode`. N.B. the actual switching will be delegated to the disclosure system (see the visibility-toggle controller); for now `disclosure` is the default.
+
+
+   .. py:attribute:: tag
+      :value: 'lion-menu'
+
+
+
+   .. py:attribute:: schema
+
+
+.. py:class:: LionItem(*children: spaday.component.Child, key: str | None = None, type: Any = None, **props: Any)
+
+   Bases: :py:obj:`spaday.component.Component`
+
+
+   Lightweight component supporting InteractiveListItemRole as a type. Supports: - 1. menu item <lion-item> Item label </lion-item> - 2. sub menu <lion-item> <button slot="invoker"> Item label </button> <lion-menu slot="subitems"> ... </lion-menu> </lion-item> Sets the role property on the right element. For case 1, this would be the item itself, for case 2 it would be the [slot=invoker].
+
+
+   .. py:attribute:: tag
+      :value: 'lion-item'
+
+
+
+   .. py:attribute:: schema
+
+
+.. py:class:: LionMenuitem(*children: spaday.component.Child, key: str | None = None, type: Any = None, **props: Any)
+
+   Bases: :py:obj:`spaday.component.Component`
+
+
+   Base for a node in the spaday component tree.
+
+   Author it two equivalent ways: nest children **positionally** in the constructor and set generic
+   props as keywords — ``App(Nav("title"), Body(...), id="root")`` — or build it up fluently with
+   ``.child()`` / ``.prop()``. A string child becomes a text node. Subclasses set the class attribute
+   ``tag`` and forward their typed props via ``props=`` (only the ones the author set — ``None`` means
+   "leave the element's own default"). CEM-generated subclasses also set the class-level ``schema``
+   used by component catalogs; hand-authored catalog components may set it explicitly.
+
+
+   .. py:attribute:: tag
+      :value: 'lion-menuitem'
+
+
+
+   .. py:attribute:: schema
+
+
 .. py:class:: LionPagination(*children: spaday.component.Child, key: str | None = None, current: float | None = None, count: float | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
@@ -707,7 +765,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionRadio(*children: spaday.component.Child, key: str | None = None, checked: bool | None = None, disabled: bool | None = None, modelValue: Any = None, choiceValue: Any = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, type: str | None = None, placeholder: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
+.. py:class:: LionRadio(*children: spaday.component.Child, key: str | None = None, readonly: bool | None = None, type: str | None = None, placeholder: str | None = None, checked: bool | None = None, disabled: bool | None = None, modelValue: Any = None, choiceValue: Any = None, autocomplete: str | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -723,7 +781,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionSelectRich(*children: spaday.component.Child, key: str | None = None, navigate_within_invoker: Any = None, interaction_mode: Literal['windows/linux', 'mac', 'auto'] | None = None, single_option: bool | None = None, orientation: str | None = None, selection_follows_focus: bool | None = None, rotate_keyboard_navigation: bool | None = None, has_no_default_selected: bool | None = None, _noTypeAhead: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, multiple_choice: bool | None = None, _isFormOrFieldset: bool | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, disabled: bool | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, opened: bool | None = None, **props: Any)
+.. py:class:: LionSelectRich(*children: spaday.component.Child, key: str | None = None, navigate_within_invoker: Any = None, interaction_mode: Literal['windows/linux', 'mac', 'auto'] | None = None, single_option: bool | None = None, opened: bool | None = None, orientation: str | None = None, selection_follows_focus: bool | None = None, rotate_keyboard_navigation: bool | None = None, has_no_default_selected: bool | None = None, _noTypeAhead: bool | None = None, readonly: bool | None = None, label: str | None = None, label_sr_only: bool | None = None, help_text: str | None = None, multiple_choice: bool | None = None, _isFormOrFieldset: bool | None = None, focused: bool | None = None, focused_visible: bool | None = None, autofocus: bool | None = None, touched: bool | None = None, dirty: bool | None = None, filled: bool | None = None, shows_feedback_for: Any = None, is_pending: bool | None = None, disabled: bool | None = None, name: str | None = None, allow_cross_root_registration: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -739,7 +797,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionSelectInvoker(*children: spaday.component.Child, key: str | None = None, selectedElement: Any = None, hostElement: Any = None, readonly: bool | None = None, single_option: bool | None = None, tabindex: float | None = None, disabled: bool | None = None, active: bool | None = None, type: str | None = None, **props: Any)
+.. py:class:: LionSelectInvoker(*children: spaday.component.Child, key: str | None = None, selectedElement: Any = None, hostElement: Any = None, readonly: bool | None = None, single_option: bool | None = None, active: bool | None = None, type: str | None = None, tabindex: float | None = None, disabled: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 
@@ -874,7 +932,7 @@ Module Contents
    .. py:attribute:: schema
 
 
-.. py:class:: LionTooltip(*children: spaday.component.Child, key: str | None = None, invoker_relation: Literal['label', 'description'] | None = None, has_arrow: bool | None = None, opened: bool | None = None, **props: Any)
+.. py:class:: LionTooltip(*children: spaday.component.Child, key: str | None = None, invoker_relation: Literal['label', 'description'] | None = None, opened: bool | None = None, has_arrow: bool | None = None, **props: Any)
 
    Bases: :py:obj:`spaday.component.Component`
 

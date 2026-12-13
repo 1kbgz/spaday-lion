@@ -1,1 +1,1 @@
-import{c as o}from"../../../../chunks/chunk-T2JFTMVT.js";import"../../../../chunks/chunk-GNR73WXY.js";import"../../../../chunks/chunk-TIEK7LWH.js";import"../../../../chunks/chunk-2FELQFK7.js";window.customElements.define("sb-action-logger",o);
+import{c as o}from"../../../../chunks/chunk-RTPQUAGW.js";import"../../../../chunks/chunk-D2G323VL.js";window.customElements.define("sb-action-logger",o);

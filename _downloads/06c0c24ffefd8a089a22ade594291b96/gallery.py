@@ -437,6 +437,36 @@ navigation = _section(
     "Navigation and progress",
     "Move through sections, disclosures, pages, and multi-step work.",
     _demo(
+        "Account menu",
+        "Use the arrow keys to move between account actions.",
+        _snippet(
+            "LionMenu, LionItem, LionMenuitem",
+            """
+            from spaday import SetProp, by_id, element
+
+            button = element("button").text("Account actions").on(
+                "click", SetProp(by_id("account-menu"), "opened", True)
+            )
+            menu = LionMenu(
+                LionMenuitem().text("Profile"),
+                LionItem(type="menuitem").text("Preferences"),
+                LionMenuitem().text("Sign out"),
+                id="account-menu",
+            )
+            """,
+        ),
+        element(
+            "div",
+            element("button", class_="secondary-button").text("Account actions").on("click", SetProp(by_id("account-menu"), "opened", True)),
+            lion.LionMenu(
+                lion.LionMenuitem().text("Profile"),
+                lion.LionItem(type="menuitem").text("Preferences"),
+                lion.LionMenuitem().text("Sign out"),
+                id="account-menu",
+            ),
+        ),
+    ),
+    _demo(
         "Tabs",
         "Associate tab and panel slots without hand-writing ARIA state.",
         _snippet(
@@ -707,6 +737,9 @@ styles = """
   lion-progress-indicator { display: block; height: .55rem; border-radius: 999px;
     background: linear-gradient(to right, var(--accent) var(--progress, 0%), var(--border) 0); }
   lion-pagination { --pagination-color: var(--accent); }
+  lion-menu [slot="list"] { padding: .35rem; background: var(--surface, white); border: 1px solid var(--border); border-radius: .5rem; }
+  lion-menuitem, lion-item { padding: .45rem .7rem; border-radius: .4rem; background: var(--accent-soft); color: var(--accent); }
+  lion-menu [role="menuitem"]:focus { outline: 2px solid var(--accent); }
   lion-tabs > [slot="tab"] { padding: .45rem .75rem; border: 0; border-bottom: 2px solid transparent; color: var(--muted); background: none; font: inherit; }
   lion-tabs > [slot="tab"][selected] { border-bottom-color: var(--accent); color: var(--ink); }
   lion-tabs > [slot="panel"] { padding-top: .75rem; }

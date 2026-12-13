@@ -1,0 +1,1 @@
+import{b as t}from"./chunk-X5F65XKF.js";var r=()=>{let e=t();e._teardownHtmlLangAttributeObserver(),document.documentElement.lang="en-GB",e._setupHtmlLangAttributeObserver(),e.reset()};export{r as a};

@@ -1,1 +1,1 @@
-import{b as e}from"../../../../chunks/chunk-GZWOBEJA.js";import"../../../../chunks/chunk-GNR73WXY.js";import"../../../../chunks/chunk-TIEK7LWH.js";import"../../../../chunks/chunk-2FELQFK7.js";customElements.define("lion-step",e);
+import{b as e}from"../../../../chunks/chunk-E6CK2LAW.js";import"../../../../chunks/chunk-D2G323VL.js";customElements.define("lion-step",e);

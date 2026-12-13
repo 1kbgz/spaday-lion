@@ -1,0 +1,1 @@
+import{a as i}from"./chunk-NLJYC6X4.js";import{w as r}from"./chunk-PFY2UBZS.js";import{j as t}from"./chunk-X5F65XKF.js";var o=class extends t(i){constructor(){super(),this.autocomplete="email",this.defaultValidators.push(new r)}};export{o as a};

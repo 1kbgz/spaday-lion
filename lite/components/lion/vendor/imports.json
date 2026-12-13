@@ -1,5 +1,4 @@
 {
-  "@lion/ui/docs/fundamentals/systems/overlays/assets/demo-overlay-positioning.mjs": "vendor/@lion/ui/docs/fundamentals/systems/overlays/assets/demo-overlay-positioning.js",
   "@lion/ui/": "vendor/@lion/ui/exports/",
   "@lion/ui/calendar-translations/": "vendor/@lion/ui/components/calendar/translations/",
   "@lion/ui/combobox-translations/": "vendor/@lion/ui/components/combobox/translations/",
@@ -14,6 +13,5 @@
   "@lion/ui/overlays-translations/": "vendor/@lion/ui/components/overlays/translations/",
   "@lion/ui/pagination-translations/": "vendor/@lion/ui/components/pagination/translations/",
   "@lion/ui/progress-indicator-translations/": "vendor/@lion/ui/components/progress-indicator/translations/",
-  "@lion/ui/validate-messages-translations/": "vendor/@lion/ui/components/validate-messages/translations/",
-  "@lion/ui/docs/": "vendor/@lion/ui/docs/"
+  "@lion/ui/validate-messages-translations/": "vendor/@lion/ui/components/validate-messages/translations/"
 }

@@ -1,0 +1,1 @@
+async function s(e=0){return new Promise(n=>{setTimeout(()=>{n(!0)},e)})}async function c(e,{isAsync:n=!1,releaseElement:i}={}){let t=i||e;e.dispatchEvent(new MouseEvent("mousedown")),n&&await s(),t.dispatchEvent(new MouseEvent("click")),t.dispatchEvent(new MouseEvent("mouseup"))}export{c as a};

@@ -1,0 +1,30 @@
+import{a as i}from"../../../../chunks/chunk-J2VZFOXO.js";import{a as o}from"../../../../chunks/chunk-IQP4ULSK.js";import{a as r}from"../../../../chunks/chunk-NNW7XOOK.js";import"../../../../chunks/chunk-HNG43TKY.js";import"../../../../chunks/chunk-X5F65XKF.js";import"../../../../chunks/chunk-XZBM657I.js";import"../../../../chunks/chunk-5G3K6R3U.js";import"../../../../chunks/chunk-47RFO7VT.js";import"../../../../chunks/chunk-G7OXZUGX.js";import"../../../../chunks/chunk-MUI3SEJC.js";import"../../../../chunks/chunk-D2G323VL.js";import{unsafeStatic as n,expect as t,fixture as b}from"@open-wc/testing";var l=b;function c({classes:{host:u=r}={},tagString:s}={}){let e=n(o(u,s));describe("lion-progress-indicator",()=>{describe("indeterminate",async()=>{it("is indeterminate when has no value attribute",async()=>{let a=await l(i` <${e}></${e}> `);t(a.indeterminate).to.be.true}),it("adds a label by default",async()=>{let a=await l(i` <${e}></${e}> `);await a.localizeNamespacesLoaded,t(a.getAttribute("aria-label")).to.equal("Loading")}),it('can override a label with "aria-label"',async()=>{let a=await l(i`
+          <${e} aria-label="foo"></${e}>
+        `);await a.localizeNamespacesLoaded,t(a.getAttribute("aria-label")).to.equal("foo"),a.setAttribute("aria-label","bar"),t(a.getAttribute("aria-label")).to.equal("bar"),a.removeAttribute("aria-label"),await a.updateComplete,t(a.getAttribute("aria-label")).to.equal("Loading")}),it('can override a label with "aria-labelledby"',async()=>{let a=await l(i`
+          <${e} aria-labelledby="foo-id"></${e}>
+        `);await a.localizeNamespacesLoaded,t(a.getAttribute("aria-labelledby")).to.equal("foo-id"),t(a.hasAttribute("aria-label")).to.be.false,a.setAttribute("aria-labelledby","bar-id"),t(a.getAttribute("aria-labelledby")).to.equal("bar-id"),t(a.hasAttribute("aria-label")).to.be.false,a.removeAttribute("aria-labelledby"),await a.updateComplete,t(a.hasAttribute("aria-labelledby")).to.be.false,t(a.getAttribute("aria-label")).to.equal("Loading")}),it("loosses default aria-label when switch to determinate state",async()=>{let a=await l(i` <${e}></${e}> `);await a.localizeNamespacesLoaded,t(a.getAttribute("aria-label")).to.equal("Loading"),a.setAttribute("value","30"),await a.updateComplete,t(a.hasAttribute("aria-label")).to.be.false}),it("keeps own aria-label when switch to determinate state",async()=>{let a=await l(i`
+          <${e} aria-label="foo"></${e}>
+        `);t(a.getAttribute("aria-label")).to.equal("foo"),a.setAttribute("value","30"),await a.updateComplete,t(a.getAttribute("aria-label")).to.equal("foo")})}),describe("determinate",async()=>{it("is determinate when it has a value",async()=>{let a=await l(i`
+          <${e} value="25" aria-label="foo"></${e}>
+        `);t(a.indeterminate).to.be.false}),it("can update value",async()=>{let a=await l(i`
+          <${e} value="25" aria-label="foo"></${e}>
+        `);t(a.getAttribute("aria-valuenow")).to.equal("25"),a.value=30,await a.updateComplete,t(a.getAttribute("aria-valuenow")).to.equal("30")}),it("can update min",async()=>{let a=await l(i`
+          <${e} value="50" aria-label="foo"></${e}>
+        `);t(a.getAttribute("aria-valuemin")).to.equal("0"),a.min=30,await a.updateComplete,t(a.getAttribute("aria-valuemin")).to.equal("30")}),it("can update max",async()=>{let a=await l(i`
+          <${e} value="50" aria-label="foo"></${e}>
+        `);t(a.getAttribute("aria-valuemax")).to.equal("100"),a.max=70,await a.updateComplete,t(a.getAttribute("aria-valuemax")).to.equal("70")}),it("min & max limits value",async()=>{let a=await l(i`
+          <${e} value="150" aria-label="foo"></${e}>
+        `);t(a.getAttribute("aria-valuenow")).to.equal("100"),a.value=-20,await a.updateComplete,t(a.getAttribute("aria-valuenow")).to.equal("0")}),it.skip("supports valuetext",async()=>{let a=await l(i`
+          <${e}
+            value="8"
+            value-text="{value}% (34 minutes) remaining"
+          ></${e}>
+        `);t(a.getAttribute("aria-valuetext")).to.equal("8% (34 minutes) remaining")}),it("becomes indeterminate if value gets removed",async()=>{let a=await l(i`<${e} value="30"></${e}> `);a.removeAttribute("value"),await a.updateComplete,t(a.indeterminate).to.be.true,t(a.getAttribute("aria-label")).to.equal("Loading")}),it("becomes indeterminate if value ain't a number",async()=>{let a=await l(i`<${e} value="30"></${e}> `);a.setAttribute("value","invalid-value"),await a.updateComplete,t(a.indeterminate).to.be.true,await a.updateComplete,t(a.hasAttribute("aria-valuenow")).to.be.false,t(a.hasAttribute("aria-valuemin")).to.be.false,t(a.hasAttribute("aria-valuemax")).to.be.false,t(a.getAttribute("aria-label")).to.equal("Loading")}),it("can update value to 0",async()=>{let a=await l(i`<${e} value="0"></${e}> `);await a.updateComplete,t(a.indeterminate).to.be.false}),it("can update value to 0 if the set value is empty string",async()=>{let a=await l(i`<${e} value=""></${e}> `);await a.updateComplete,t(a.indeterminate).to.be.false})}),describe("Subclasers",()=>{it("can use _progressPercentage getter to get the progress percentage",async()=>{let a=await l(i`
+          <${e} max="50" value="10" aria-label="foo"></${e}>
+        `);t(a._progressPercentage).to.equal(20)})}),describe("Accessibility",()=>{it("by default",async()=>{let a=await l(i` <${e}></${e}> `);t(a.getAttribute("role")).to.equal("progressbar")}),describe("indeterminate",()=>{it("passes a11y test",async()=>{let a=await l(i` <${e}></${e}> `);await t(a).to.be.accessible()})}),describe("determinate",()=>{it("passes a11y test",async()=>{let a=await l(i`
+            <${e} value="25" aria-label="foo"></${e}>
+          `);await t(a).to.be.accessible()}),it("once value is set",async()=>{let a=await l(i`
+            <${e} value="25" aria-label="foo"></${e}>
+          `);t(a.getAttribute("aria-valuenow")).to.equal("25")}),it("allows to set min & max values",async()=>{let a=await l(i`
+            <${e} value="25" aria-label="foo"></${e}>
+          `);t(a.getAttribute("aria-valuemin")).to.equal("0"),t(a.getAttribute("aria-valuemax")).to.equal("100")})})})})}export{c as runProgressIndicatorSuite};
