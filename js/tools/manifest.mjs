@@ -167,6 +167,23 @@ function resolve(decl, owner, missing) {
   return out;
 }
 
+// Lion 0.22 and later omit mixin members from the published manifest.
+// Use the last complete manifest for inherited inputs and events only.
+const legacy = manifestOf("lion-manifest", ".");
+function withInheritedAPI(current) {
+  const previous = declaration(legacy.manifest, current.name);
+  if (!previous) return current;
+  const inherited = resolve(previous, legacy, missing);
+  for (const key of ["attributes", "events"]) {
+    const names = new Set(current[key].map((field) => field.name));
+    for (const field of inherited[key]) {
+      if (field.inheritedFrom && !names.has(field.name))
+        current[key].push(field);
+    }
+  }
+  return current;
+}
+
 const missing = new Set();
 const modules = [];
 let schemaVersion;
@@ -177,7 +194,8 @@ for (const name of PACKAGES) {
     const declarations = (mod.declarations ?? [])
       .filter((decl) => decl.customElement && decl.tagName)
       .map((decl) => resolve(decl, owner, missing))
-      .filter((decl) => !REGISTERED || REGISTERED.has(decl.tagName));
+      .filter((decl) => !REGISTERED || REGISTERED.has(decl.tagName))
+      .map(withInheritedAPI);
     if (declarations.length)
       modules.push({
         kind: mod.kind,
