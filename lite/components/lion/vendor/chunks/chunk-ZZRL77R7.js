@@ -1,0 +1,1 @@
+import{a as t}from"./chunk-LLS3QP6Q.js";function r(e){let o=t(e);return{...o,_inputNode:o._inputNode,_listboxNode:e._listboxNode,_activeDescendantOwnerNode:e._activeDescendantOwnerNode}}export{r as a};

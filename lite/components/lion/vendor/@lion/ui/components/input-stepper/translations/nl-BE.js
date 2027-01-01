@@ -1,1 +1,1 @@
-import{a as o}from"../../../../../chunks/chunk-A3FHG2AB.js";var t={...o};export{t as default};
+import{a as o}from"../../../../../chunks/chunk-KDX3XLMG.js";var t={...o};export{t as default};
